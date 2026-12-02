@@ -345,6 +345,15 @@ void ServerProxy::requestRefuseConnection(deskflow::core::ConnectionRefusal reas
   ));
 }
 
+void ServerProxy::requestSwitchToComputer(const std::string &computer)
+{
+  if (computer.empty() || computer.size() > 128) {
+    LOG_WARN("refusing invalid switch target name");
+    return;
+  }
+  ProtocolUtil::writef(m_stream, kMsgDSwitchToComputer, &computer);
+}
+
 void ServerProxy::onInfoChanged()
 {
   // ignore mouse motion until we receive acknowledgment of our info
