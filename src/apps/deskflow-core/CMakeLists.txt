@@ -10,6 +10,8 @@ add_executable(${target}
   CoreArgs.h
   CoreArgParser.h
   CoreArgParser.cpp
+  Ku0108HidSwitch.h
+  Ku0108HidSwitch.cpp
 )
 
 if(WIN32)
