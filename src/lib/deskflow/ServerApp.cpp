@@ -562,6 +562,15 @@ int ServerApp::mainLoop()
   return exitCode;
 }
 
+bool ServerApp::requestSwitchToComputer(const QString &computer)
+{
+  if (m_server == nullptr || computer.isEmpty()) {
+    return false;
+  }
+  m_server->requestSwitchToComputer(computer.toStdString());
+  return true;
+}
+
 void ServerApp::resetServer()
 {
   LOG_VERBOSE("resetting server");
