@@ -7,11 +7,22 @@
 
 #pragma once
 
+#include "base/Event.h"
 #include "server/BaseClientProxy.h"
+
+#include <string>
+#include <utility>
 
 namespace deskflow {
 class IStream;
 }
+
+class ClientProxySwitchRequestInfo : public EventData
+{
+public:
+  explicit ClientProxySwitchRequestInfo(std::string computerName) : computer(std::move(computerName)) {}
+  std::string computer;
+};
 
 //! Generic proxy for client
 class ClientProxy : public BaseClientProxy
