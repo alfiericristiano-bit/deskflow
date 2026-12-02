@@ -64,6 +64,7 @@ public:
   void closeClient(Client *client);
   bool startClient();
   void stopClient();
+  bool requestSwitchToComputer(const QString &computer);
   Client *getClientPtr()
   {
     return m_client;
