@@ -1,0 +1,52 @@
+name: Build Deskflow Core - Windows x64
+
+on:
+  push:
+    branches:
+      - feature/switch-monitor-ipc
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-core:
+    runs-on: windows-2022
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup MSVC
+        uses: TheMrMilchmann/setup-msvc-dev@v4
+        with:
+          arch: amd64
+          spectre: true
+
+      - name: Install Deskflow dependencies
+        id: deps
+        uses: ./.github/actions/install-dependencies
+        with:
+          qt-version: 6.11.3
+          vcpkg-triplet: x64-windows-release
+
+      - name: Configure
+        shell: pwsh
+        run: >
+          cmake -B build -G Ninja
+          -DCMAKE_BUILD_TYPE=Release
+          -DSKIP_BUILD_TESTS=ON
+          -DCMAKE_COMPILE_WARNING_AS_ERROR=ON
+          -DBUILD_INSTALLER=OFF
+          ${{ steps.deps.outputs.vcpkg-cmake-config }}
+
+      - name: Build Deskflow Core
+        run: cmake --build build --config Release --parallel 8 --target deskflow-core
+
+      - name: Upload Core executable
+        uses: actions/upload-artifact@v4
+        with:
+          name: deskflow-core-v1.27.0-switch-monitor-windows-x64
+          path: build/bin/deskflow-core.exe
+          if-no-files-found: error
+          retention-days: 14
