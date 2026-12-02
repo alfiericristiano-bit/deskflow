@@ -101,6 +101,9 @@ Server::Server(ServerConfig &config, PrimaryClient *primaryClient, deskflow::Com
   m_events->addHandler(EventTypes::ServerSwitchToComputer, m_inputFilter, [this](const auto &e) {
     handleSwitchToComputerEvent(e);
   });
+  m_events->addHandler(EventTypes::ServerSwitchToComputerRequest, m_inputFilter, [this](const auto &e) {
+    handleSwitchToComputerRequestEvent(e);
+  });
   m_events->addHandler(EventTypes::ServerSwitchInDirection, m_inputFilter, [this](const auto &e) {
     handleSwitchInDirectionEvent(e);
   });
@@ -167,6 +170,7 @@ Server::~Server()
   m_events->removeHandler(PrimaryComputerFakeInputBegin, m_inputFilter);
   m_events->removeHandler(PrimaryComputerFakeInputEnd, m_inputFilter);
   m_events->removeHandler(Timer, this);
+  m_events->removeHandler(ServerSwitchToComputerRequest, m_inputFilter);
   stopSwitch();
 
   try {
@@ -266,6 +270,9 @@ void Server::adoptClient(BaseClientProxy *client)
     closeClient(client, kMsgEBusy);
     return;
   }
+  m_events->addHandler(EventTypes::ClientProxySwitchRequest, client, [this, client](const auto &event) {
+    handleClientProxySwitchRequest(event, client);
+  });
   LOG_DEBUG("client \"%s\" has connected", getName(client).c_str());
   ipcSendConnectionState(deskflow::core::ConnectionState::Connected);
   sendConnectedClientsIpc();
@@ -312,6 +319,17 @@ void Server::getClients(std::vector<std::string> &list) const
   for (auto index = m_clients.begin(); index != m_clients.end(); ++index) {
     list.push_back(index->first);
   }
+}
+
+void Server::requestSwitchToComputer(const std::string &computer)
+{
+  if (computer.empty() || computer.size() > 128) {
+    LOG_WARN("refusing invalid switch target name");
+    return;
+  }
+  m_events->addEvent(Event(
+      EventTypes::ServerSwitchToComputerRequest, m_inputFilter, new SwitchToComputerInfo(computer)
+  ));
 }
 
 void Server::sendConnectedClientsIpc() const
@@ -1322,6 +1340,36 @@ void Server::handleSwitchToComputerEvent(const Event &event)
   }
 }
 
+void Server::handleSwitchToComputerRequestEvent(const Event &event)
+{
+  const auto *info = static_cast<SwitchToComputerInfo *>(event.getDataObject());
+  if (info == nullptr) {
+    return;
+  }
+
+  const auto index = m_clients.find(info->m_computer);
+  if (index == m_clients.end()) {
+    LOG_WARN("requested computer \"%s\" is not connected", info->m_computer.c_str());
+    return;
+  }
+  jumpToComputer(index->second);
+}
+
+void Server::handleClientProxySwitchRequest(const Event &event, BaseClientProxy *client)
+{
+  const auto *info = static_cast<ClientProxySwitchRequestInfo *>(event.getDataObject());
+  if (info == nullptr) {
+    return;
+  }
+
+  const auto index = m_clients.find(getName(client));
+  if (index == m_clients.end() || index->second != client) {
+    LOG_WARN("ignoring switch request from a disconnected client");
+    return;
+  }
+  requestSwitchToComputer(info->computer);
+}
+
 void Server::handleSwitchInDirectionEvent(const Event &event)
 {
   const auto *info = static_cast<SwitchInDirectionInfo *>(event.getData());
@@ -1933,6 +1981,7 @@ bool Server::removeClient(BaseClientProxy *client)
   m_events->removeHandler(ComputerShapeChanged, client->getEventTarget());
   m_events->removeHandler(ClipboardGrabbed, client->getEventTarget());
   m_events->removeHandler(ClipboardChanged, client->getEventTarget());
+  m_events->removeHandler(ClientProxySwitchRequest, client);
 
   // remove from list
   m_clients.erase(getName(client));
