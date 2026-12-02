@@ -175,6 +175,18 @@ bool ClientProxy1_0::parseMessage(const uint8_t *code)
     // discard no-ops
     LOG_VERBOSE("no-op from", getName().c_str());
     return true;
+  } else if (memcmp(code, kMsgDSwitchToComputer, 4) == 0) {
+    std::string computer;
+    if (!ProtocolUtil::readf(getStream(), kMsgDSwitchToComputer + 4, &computer)) {
+      return false;
+    }
+    if (computer.empty() || computer.size() > 128) {
+      return false;
+    }
+    m_events->addEvent(Event(
+        EventTypes::ClientProxySwitchRequest, getEventTarget(), new ClientProxySwitchRequestInfo(std::move(computer))
+    ));
+    return true;
   } else if (memcmp(code, kMsgCClipboard, 4) == 0) {
     return recvGrabClipboard();
   } else if (memcmp(code, kMsgDClipboard, 4) == 0) {
