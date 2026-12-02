@@ -8,6 +8,10 @@
 
 #include "CoreArgParser.h"
 
+#if defined(Q_OS_WIN)
+#include "Ku0108HidSwitch.h"
+#endif
+
 #include "arch/Arch.h"
 #include "base/EventQueue.h"
 #include "base/Log.h"
@@ -26,6 +30,8 @@
 #include <QSharedMemory>
 #include <QTextStream>
 #include <QThread>
+
+#include <memory>
 
 void qtMessageHandler(QtMsgType type, const QMessageLogContext &context, const QString &message)
 {
@@ -141,6 +147,15 @@ int main(int argc, char **argv)
       Qt::QueuedConnection
   );
   ipcServer->listen();
+
+#if defined(Q_OS_WIN)
+  // The Olivetti is attached to the ANDRITZ server. Read its vendor HID
+  // reports in-process and route them through Deskflow's normal switch path.
+  std::unique_ptr<Ku0108HidSwitch> ku0108HidSwitch;
+  if (parser.serverMode()) {
+    ku0108HidSwitch = std::make_unique<Ku0108HidSwitch>();
+  }
+#endif
 
   QThread coreThread;
   QObject::connect(&coreThread, &QThread::finished, &app, &QApplication::quit);
