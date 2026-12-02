@@ -48,6 +48,7 @@ public:
   //@{
 
   void onInfoChanged();
+  void requestSwitchToComputer(const std::string &computer);
   bool onGrabClipboard(ClipboardID);
   void onClipboardChanged(ClipboardID, const IClipboard *);
 
