@@ -40,13 +40,16 @@ jobs:
           -DBUILD_INSTALLER=OFF
           ${{ steps.deps.outputs.vcpkg-cmake-config }}
 
-      - name: Build Deskflow Core
-        run: cmake --build build --config Release --parallel 8 --target deskflow-core
+      - name: Build Deskflow applications
+        run: cmake --build build --config Release --parallel 8 --target deskflow deskflow-core deskflow-daemon
 
-      - name: Upload Core executable
+      - name: Upload matching Deskflow executables
         uses: actions/upload-artifact@v4
         with:
-          name: deskflow-core-v1.27.0-switch-monitor-windows-x64
-          path: build/bin/deskflow-core.exe
+          name: deskflow-v1.27.0-switch-monitor-windows-x64
+          path: |
+            build/bin/deskflow.exe
+            build/bin/deskflow-core.exe
+            build/bin/deskflow-daemon.exe
           if-no-files-found: error
           retention-days: 14
