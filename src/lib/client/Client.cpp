@@ -88,6 +88,15 @@ void Client::setServerAddress(const NetworkAddress &address)
   m_serverAddress = address;
 }
 
+bool Client::requestSwitchToComputer(const std::string &computer)
+{
+  if (!m_ready || m_server == nullptr || computer.empty() || computer.size() > 128) {
+    return false;
+  }
+  m_server->requestSwitchToComputer(computer);
+  return true;
+}
+
 void Client::connect(size_t addressIndex)
 {
   if (m_stream != nullptr) {
