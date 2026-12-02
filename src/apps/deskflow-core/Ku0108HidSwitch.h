@@ -7,7 +7,7 @@
 
 #pragma once
 
-#if defined(Q_OS_WIN)
+#if defined(_WIN32)
 
 #include <QWidget>
 
