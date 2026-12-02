@@ -307,6 +307,11 @@ bool ClientApp::startClient()
   return true;
 }
 
+bool ClientApp::requestSwitchToComputer(const QString &computer)
+{
+  return m_client != nullptr && m_client->requestSwitchToComputer(computer.toStdString());
+}
+
 void ClientApp::stopClient()
 {
   closeClient(m_client);
