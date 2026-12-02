@@ -1016,6 +1016,7 @@ extern const char *const kMsgDInfo;
  * @since Protocol version 1.0
  */
 extern const char *const kMsgDSetOptions;
+extern const char *const kMsgDSwitchToComputer;
 
 /** @} */ // end of protocol_info group
 
