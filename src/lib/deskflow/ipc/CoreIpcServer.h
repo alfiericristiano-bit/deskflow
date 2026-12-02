@@ -18,7 +18,6 @@ namespace deskflow::core::ipc {
 class CoreIpcServer : public IpcServer
 {
   Q_OBJECT
-  Q_OBJECT
 
 public:
   explicit CoreIpcServer(QObject *parent);
