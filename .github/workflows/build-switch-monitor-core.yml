@@ -1,4 +1,4 @@
-name: Build Deskflow Core - Windows x64
+name: Build Deskflow - Windows x64
 
 on:
   push:
