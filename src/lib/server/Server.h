@@ -198,6 +198,7 @@ public:
   */
   void getClients(std::vector<std::string> &list) const;
   void sendConnectedClientsIpc() const;
+  void requestSwitchToComputer(const std::string &computer);
   size_t getMaximumClipboardSizeBytes() const;
 
   //@}
@@ -319,6 +320,8 @@ private:
   void handleClientDisconnected(BaseClientProxy *client);
   void handleClientCloseTimeout(BaseClientProxy *client);
   void handleSwitchToComputerEvent(const Event &event);
+  void handleSwitchToComputerRequestEvent(const Event &event);
+  void handleClientProxySwitchRequest(const Event &event, BaseClientProxy *client);
   void handleSwitchInDirectionEvent(const Event &event);
   void handleToggleComputerEvent(const Event &);
   void handleKeyboardBroadcastEvent(const Event &event);
