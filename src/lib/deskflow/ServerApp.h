@@ -86,6 +86,7 @@ public:
   ClientListener *openClientListener(const NetworkAddress &address);
   Server *openServer(ServerConfig &config, PrimaryClient *primaryClient);
   bool startServer();
+  bool requestSwitchToComputer(const QString &computer);
   Server *getServerPtr()
   {
     return m_server;
