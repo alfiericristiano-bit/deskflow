@@ -125,6 +125,21 @@ int main(int argc, char **argv)
   QObject::connect(
       ipcServer, &deskflow::core::ipc::IpcServer::stopProcessRequested, coreApp, &App::quit, Qt::DirectConnection
   );
+  QObject::connect(
+      ipcServer, &deskflow::core::ipc::CoreIpcServer::switchToComputerRequested, coreApp,
+      [coreApp](const QString &computer) {
+        bool accepted = false;
+        if (auto *serverApp = dynamic_cast<ServerApp *>(coreApp)) {
+          accepted = serverApp->requestSwitchToComputer(computer);
+        } else if (auto *clientApp = dynamic_cast<ClientApp *>(coreApp)) {
+          accepted = clientApp->requestSwitchToComputer(computer);
+        }
+        if (!accepted) {
+          LOG_WARN("switch request could not be forwarded to Deskflow: %s", computer.toUtf8().constData());
+        }
+      },
+      Qt::QueuedConnection
+  );
   ipcServer->listen();
 
   QThread coreThread;
