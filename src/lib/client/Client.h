@@ -112,6 +112,7 @@ public:
   */
   void connect(size_t addressIndex = 0);
   void setServerAddress(const NetworkAddress &address);
+  bool requestSwitchToComputer(const std::string &computer);
 
   //! Disconnect
   /*!
