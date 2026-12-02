@@ -18,11 +18,15 @@ namespace deskflow::core::ipc {
 class CoreIpcServer : public IpcServer
 {
   Q_OBJECT
+  Q_OBJECT
 
 public:
   explicit CoreIpcServer(QObject *parent);
 
   static CoreIpcServer &instance();
+
+Q_SIGNALS:
+  void switchToComputerRequested(const QString &computer);
 
 private:
   void processCommand(QLocalSocket *clientSocket, const QString &command, const QStringList &parts) override;
