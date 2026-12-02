@@ -110,6 +110,9 @@ enum class EventTypes : uint32_t
   */
   ClientProxyDisconnected,
 
+  /// A connected client requested an explicit switch to another computer.
+  ClientProxySwitchRequest,
+
   /** This event is sent when the client has correctly responded to the hello message.
       The target is this.
   */
@@ -132,6 +135,9 @@ enum class EventTypes : uint32_t
       The event data is a pointer to SwitchToComputerInfo that indicates the target computer.
   */
   ServerSwitchToComputer,
+
+  /// Internal request to switch to a named computer, posted by Core IPC or a connected client.
+  ServerSwitchToComputerRequest,
 
   /// This event is sent to inform the server to toggle computers.  These is no event data.
   ServerToggleComputer,
