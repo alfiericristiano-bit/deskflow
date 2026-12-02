@@ -10,6 +10,7 @@
 #include "common/Constants.h"
 
 #include <QLocalSocket>
+#include <QRegularExpression>
 
 namespace deskflow::core::ipc {
 
@@ -29,7 +30,22 @@ CoreIpcServer &CoreIpcServer::instance()
 
 void CoreIpcServer::processCommand(QLocalSocket *clientSocket, const QString &command, const QStringList &parts)
 {
-  Q_UNUSED(parts)
+  if (command == QStringLiteral("switchTo")) {
+    if (parts.size() != 2) {
+      writeToClientSocket(clientSocket, QStringLiteral("error=invalid switch target"));
+      return;
+    }
+    const QString target = parts.at(1).trimmed();
+    static const QRegularExpression validName(QStringLiteral("^[A-Za-z0-9._-]{1,128}$"));
+    if (!validName.match(target).hasMatch()) {
+      writeToClientSocket(clientSocket, QStringLiteral("error=invalid switch target"));
+      return;
+    }
+    writeToClientSocket(clientSocket, QStringLiteral("ok"));
+    Q_EMIT switchToComputerRequested(target);
+    LOG_DEBUG("core ipc accepted switch request to: %s", target.toUtf8().constData());
+    return;
+  }
   if (command == QStringLiteral("stop")) {
     LOG_DEBUG("core ipc server got stop message");
     writeToClientSocket(clientSocket, QStringLiteral("ok"));
