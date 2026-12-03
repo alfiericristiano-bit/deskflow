@@ -553,7 +553,7 @@ static const Win32Modifiers s_modifiers[] = {{VK_SHIFT, KeyModifierShift},      
                                              {VK_RSHIFT, KeyModifierShift},     {VK_CONTROL, KeyModifierControl},
                                              {VK_LCONTROL, KeyModifierControl}, {VK_RCONTROL, KeyModifierControl},
                                              {VK_MENU, KeyModifierAlt},         {VK_LMENU, KeyModifierAlt},
-                                             {VK_RMENU, KeyModifierAlt},        {VK_LWIN, KeyModifierSuper},
+                                             {VK_LWIN, KeyModifierSuper},
                                              {VK_RWIN, KeyModifierSuper}};
 
 MSWindowsKeyState::MSWindowsKeyState(
@@ -799,6 +799,12 @@ KeyModifierMask MSWindowsKeyState::pollActiveModifiers() const
     if (button != 0 && isKeyDown(button)) {
       state |= s_modifiers[i].m_mask;
     }
+  }
+
+  // Right Alt is AltGr on Windows, not the regular Alt modifier.
+  const KeyButton altGrButton = virtualKeyToButton(VK_RMENU);
+  if (altGrButton != 0 && isKeyDown(altGrButton)) {
+    state |= KeyModifierAltGr;
   }
 
   // we can get toggle modifiers from the system
