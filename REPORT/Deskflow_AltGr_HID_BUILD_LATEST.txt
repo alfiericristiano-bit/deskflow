@@ -1,6 +1,6 @@
 ﻿**********************
 Inizio trascrizione Windows PowerShell
-Ora di inizio: 20261204092348
+Ora di inizio: 20261204092419
 Nome utente: SALICO_IT\cristianoalfieri
 Esegui come utente: SALICO_IT\cristianoalfieri
 Nome configurazione: 
@@ -18,10 +18,10 @@ SerializationVersion: 1.1.0.1
 **********************
 Trascrizione avviata. File di output: C:\Users\cristianoalfieri\Documents\Deskflow_AltGr_HID_BUILD.txt
 
-=== INIZIALIZZAZIONE VISUAL STUDIO ===
+=== COMPILAZIONE CON VISUAL STUDIO ===
 
 ERRORE: L'espressione che segue '&' in un elemento della pipeline ha prodotto un oggetto non valido. Deve restituire un nome di comando, un blocco di script o un oggetto CommandInfo.
 **********************
 Fine trascrizione Windows PowerShell
-Ora di fine: 20261204092348
+Ora di fine: 20261204092419
 **********************
