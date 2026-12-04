@@ -1,0 +1,533 @@
+﻿DESKFLOW - COMPILAZIONE ALTGR
+Data: 04/12/2026 08:09:50
+Branch: fix/windows-altgr-right-menu
+Build: build-vcpkg - Release
+
+--- OUTPUT COMPILAZIONE ---
+[0/2] Re-checking globbed directories...
+[1/355] Automatic MOC and UIC for target wix-custom
+[2/355] Building CXX object deploy\CMakeFiles\wix-custom.dir\wix-custom_autogen\mocs_compilation.cpp.obj
+[3/355] Running utility command for docs
+[4/355] Building CXX object deploy\CMakeFiles\wix-custom.dir\windows\wix-custom.cpp.obj
+[5/355] Automatic MOC and UIC for target common
+[6/355] Linking CXX shared library deploy\wix-custom.dll
+[7/355] Generating .lupdate/deskflow_es.ts.stamp
+[8/355] Generating .lupdate/deskflow_ko.ts.stamp
+[9/355] Generating .lupdate/deskflow_ja.ts.stamp
+[10/355] Generating .lupdate/deskflow_en.ts.stamp
+[11/355] Generating .lupdate/deskflow_it.ts.stamp
+[12/355] Generating .lupdate/deskflow_zh_CN.ts.stamp
+[13/355] Generating .lupdate/deskflow_ru.ts.stamp
+[14/355] Generating deskflow_es.qm
+Updating 'E:/deskflow-altgr/build-vcpkg/translations/deskflow_es.qm'...
+    Generated 317 translation(s) (12 finished and 305 unfinished)
+    Ignored 6 untranslated source text(s)
+[15/355] Generating deskflow_en.qm
+Updating 'E:/deskflow-altgr/build-vcpkg/translations/deskflow_en.qm'...
+    Generated 1 translation(s) (1 finished and 0 unfinished)
+[16/355] Generating deskflow_it.qm
+Updating 'E:/deskflow-altgr/build-vcpkg/translations/deskflow_it.qm'...
+    Generated 317 translation(s) (204 finished and 113 unfinished)
+    Ignored 6 untranslated source text(s)
+[17/355] Generating deskflow_ja.qm
+Updating 'E:/deskflow-altgr/build-vcpkg/translations/deskflow_ja.qm'...
+    Generated 320 translation(s) (270 finished and 50 unfinished)
+    Ignored 3 untranslated source text(s)
+[18/355] Generating deskflow_ko.qm
+Updating 'E:/deskflow-altgr/build-vcpkg/translations/deskflow_ko.qm'...
+    Generated 317 translation(s) (213 finished and 104 unfinished)
+    Ignored 6 untranslated source text(s)
+[19/355] Generating deskflow_ru.qm
+Updating 'E:/deskflow-altgr/build-vcpkg/translations/deskflow_ru.qm'...
+    Generated 317 translation(s) (217 finished and 100 unfinished)
+    Ignored 6 untranslated source text(s)
+[20/355] Generating deskflow_zh_CN.qm
+Updating 'E:/deskflow-altgr/build-vcpkg/translations/deskflow_zh_CN.qm'...
+    Generated 317 translation(s) (204 finished and 113 unfinished)
+    Ignored 6 untranslated source text(s)
+[21/355] Building CXX object src\lib\common\CMakeFiles\common.dir\Action.cpp.obj
+[22/355] Building CXX object src\lib\common\CMakeFiles\common.dir\Hotkey.cpp.obj
+[23/355] Building CXX object src\lib\common\CMakeFiles\common.dir\common_autogen\mocs_compilation.cpp.obj
+[24/355] Building CXX object src\lib\common\CMakeFiles\common.dir\KeySequence.cpp.obj
+[25/355] Building CXX object src\lib\common\CMakeFiles\common.dir\QSettingsProxy.cpp.obj
+[26/355] Building CXX object src\lib\common\CMakeFiles\common.dir\I18N.cpp.obj
+[27/355] Building CXX object src\lib\common\CMakeFiles\common.dir\Settings.cpp.obj
+[28/355] Linking CXX static library src\lib\common\common.lib
+[29/355] Automatic MOC and UIC for target client
+[30/355] Automatic MOC and UIC for target arch
+[31/355] Automatic MOC and UIC for target io
+[32/355] Automatic MOC and UIC for target server
+[33/355] Building CXX object src\lib\client\CMakeFiles\client.dir\client_autogen\mocs_compilation.cpp.obj
+[34/355] Building CXX object src\lib\arch\CMakeFiles\arch.dir\arch_autogen\mocs_compilation.cpp.obj
+[35/355] Automatic MOC and UIC for target LogLevelTests
+[36/355] Automatic MOC and UIC for target SettingsTests
+[37/355] Automatic MOC and UIC for target I18NTests
+[38/355] Automatic MOC and UIC for target KeySequenceTests
+[39/355] Building CXX object src\lib\arch\CMakeFiles\arch.dir\win32\XArchWindows.cpp.obj
+[40/355] Building CXX object src\lib\arch\CMakeFiles\arch.dir\win32\ArchLogWindows.cpp.obj
+[41/355] Building CXX object src\lib\io\CMakeFiles\io.dir\io_autogen\mocs_compilation.cpp.obj
+[42/355] Building CXX object src\lib\client\CMakeFiles\client.dir\ServerProxy.cpp.obj
+[43/355] Building CXX object src\lib\arch\CMakeFiles\arch.dir\win32\ArchDaemonWindows.cpp.obj
+[44/355] Building CXX object src\lib\arch\CMakeFiles\arch.dir\win32\ArchMultithreadWindows.cpp.obj
+[45/355] Building CXX object src\lib\server\CMakeFiles\server.dir\server_autogen\mocs_compilation.cpp.obj
+[46/355] Building CXX object src\lib\arch\CMakeFiles\arch.dir\win32\ArchMiscWindows.cpp.obj
+[47/355] Building CXX object src\lib\io\CMakeFiles\io.dir\StreamBuffer.cpp.obj
+[48/355] Building CXX object src\lib\io\CMakeFiles\io.dir\StreamFilter.cpp.obj
+[49/355] Building CXX object src\lib\client\CMakeFiles\client.dir\ServerProxy1_7.cpp.obj
+[50/355] Building CXX object src\lib\arch\CMakeFiles\arch.dir\Arch.cpp.obj
+[51/355] Building CXX object src\lib\server\CMakeFiles\server.dir\BaseClientProxy.cpp.obj
+[52/355] Building CXX object src\lib\arch\CMakeFiles\arch.dir\win32\ArchNetworkWinsock.cpp.obj
+[53/355] Building CXX object src\lib\client\CMakeFiles\client.dir\Client.cpp.obj
+[54/355] Building CXX object src\lib\io\CMakeFiles\io.dir\IOException.cpp.obj
+[55/355] Linking CXX static library src\lib\arch\arch.lib
+[56/355] Linking CXX static library src\lib\io\io.lib
+[57/355] Building CXX object src\lib\client\CMakeFiles\client.dir\ServerProxy1_8.cpp.obj
+[58/355] Linking CXX static library src\lib\client\client.lib
+[59/355] Automatic MOC and UIC for target base
+[60/355] Building CXX object src\lib\base\CMakeFiles\base.dir\base_autogen\mocs_compilation.cpp.obj
+[61/355] Building CXX object src\lib\server\CMakeFiles\server.dir\ClientProxy.cpp.obj
+[62/355] Building CXX object src\lib\server\CMakeFiles\server.dir\ClientProxy1_0.cpp.obj
+[63/355] Building CXX object src\lib\server\CMakeFiles\server.dir\ClientProxy1_1.cpp.obj
+[64/355] Building CXX object src\lib\base\CMakeFiles\base.dir\FunctionEventJob.cpp.obj
+[65/355] Automatic MOC and UIC for target platform
+[66/355] Building CXX object src\lib\base\CMakeFiles\base.dir\FunctionJob.cpp.obj
+[67/355] Building CXX object src\lib\server\CMakeFiles\server.dir\ClientProxy1_2.cpp.obj
+[68/355] Building CXX object src\lib\server\CMakeFiles\server.dir\ClientProxy1_3.cpp.obj
+[69/355] Building CXX object src\lib\base\CMakeFiles\base.dir\BaseException.cpp.obj
+[70/355] Building CXX object src\lib\server\CMakeFiles\server.dir\ClientListener.cpp.obj
+[71/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\platform_autogen\mocs_compilation.cpp.obj
+[72/355] Building CXX object src\lib\base\CMakeFiles\base.dir\String.cpp.obj
+[73/355] Building CXX object src\lib\base\CMakeFiles\base.dir\Unicode.cpp.obj
+[74/355] Building CXX object src\lib\server\CMakeFiles\server.dir\ClientProxy1_4.cpp.obj
+[75/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsClipboardFacade.cpp.obj
+[76/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsClipboardAnyTextConverter.cpp.obj
+[77/355] Building CXX object src\lib\server\CMakeFiles\server.dir\ClientProxy1_5.cpp.obj
+[78/355] Building CXX object src\lib\base\CMakeFiles\base.dir\SimpleEventQueueBuffer.cpp.obj
+[79/355] Building CXX object src\lib\base\CMakeFiles\base.dir\LogOutputters.cpp.obj
+[80/355] Building CXX object src\lib\base\CMakeFiles\base.dir\EventQueue.cpp.obj
+[81/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsClipboardHTMLConverter.cpp.obj
+[82/355] Building CXX object src\lib\base\CMakeFiles\base.dir\Stopwatch.cpp.obj
+[83/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsClipboardUTF16Converter.cpp.obj
+[84/355] Building CXX object src\lib\base\CMakeFiles\base.dir\Log.cpp.obj
+[85/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsPowerManager.cpp.obj
+[86/355] Linking CXX static library src\lib\base\base.lib
+[87/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsClipboard.cpp.obj
+[88/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsClipboardBitmapConverter.cpp.obj
+[89/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsEventQueueBuffer.cpp.obj
+[90/355] Automatic MOC and UIC for target mt
+[91/355] Building CXX object src\lib\mt\CMakeFiles\mt.dir\mt_autogen\mocs_compilation.cpp.obj
+[92/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsDebugOutputter.cpp.obj
+[93/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsHook.cpp.obj
+[94/355] Building CXX object src\lib\mt\CMakeFiles\mt.dir\Lock.cpp.obj
+[95/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsKeyState.cpp.obj
+[96/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsDesks.cpp.obj
+[97/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsProcess.cpp.obj
+[98/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsComputer.cpp.obj
+[99/355] Building CXX object src\lib\mt\CMakeFiles\mt.dir\MTException.cpp.obj
+[100/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsSession.cpp.obj
+[101/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsScreenSaver.cpp.obj
+[102/355] Building CXX object src\lib\mt\CMakeFiles\mt.dir\CondVar.cpp.obj
+[103/355] Building CXX object src\lib\platform\CMakeFiles\platform.dir\MSWindowsWatchdog.cpp.obj
+[104/355] Building CXX object src\lib\mt\CMakeFiles\mt.dir\Mutex.cpp.obj
+[105/355] Linking CXX static library src\lib\platform\platform.lib
+[106/355] Building CXX object src\lib\mt\CMakeFiles\mt.dir\Thread.cpp.obj
+[107/355] Linking CXX static library src\lib\mt\mt.lib
+[108/355] Building CXX object src\lib\server\CMakeFiles\server.dir\ClientProxy1_8.cpp.obj
+[109/355] Automatic MOC and UIC for target app
+[110/355] Automatic MOC and UIC for target net
+[111/355] Building CXX object src\lib\server\CMakeFiles\server.dir\ClientProxy1_6.cpp.obj
+[112/355] Building CXX object src\lib\server\CMakeFiles\server.dir\ClientProxy1_7.cpp.obj
+[113/355] Building CXX object src\lib\server\CMakeFiles\server.dir\PrimaryClient.cpp.obj
+[114/355] Building CXX object src\lib\server\CMakeFiles\server.dir\ClientProxyUnknown.cpp.obj
+[115/355] Automatic MOC and UIC for target ArchTests
+[116/355] Building CXX object src\lib\net\CMakeFiles\net.dir\IDataSocket.cpp.obj
+[117/355] Building CXX object src\lib\server\CMakeFiles\server.dir\Config.cpp.obj
+[118/355] Building CXX object src\lib\server\CMakeFiles\server.dir\InputFilter.cpp.obj
+[119/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\app_autogen\mocs_compilation.cpp.obj
+[120/355] Building CXX object src\lib\server\CMakeFiles\server.dir\Server.cpp.obj
+[121/355] Building CXX object src\lib\net\CMakeFiles\net.dir\net_autogen\mocs_compilation.cpp.obj
+[122/355] Building CXX object src\lib\net\CMakeFiles\net.dir\Fingerprint.cpp.obj
+[123/355] Building CXX object src\lib\net\CMakeFiles\net.dir\SocketException.cpp.obj
+[124/355] Building CXX object src\lib\net\CMakeFiles\net.dir\FingerprintDatabase.cpp.obj
+[125/355] Building CXX object src\lib\net\CMakeFiles\net.dir\NetworkAddress.cpp.obj
+[126/355] Building C object src\lib\net\CMakeFiles\net.dir\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[127/355] Building CXX object src\lib\net\CMakeFiles\net.dir\TCPSocketFactory.cpp.obj
+[128/355] Building CXX object src\lib\net\CMakeFiles\net.dir\SecureListenSocket.cpp.obj
+[129/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\Chunk.cpp.obj
+[130/355] Building CXX object src\lib\net\CMakeFiles\net.dir\SecureUtils.cpp.obj
+[131/355] Building CXX object src\lib\net\CMakeFiles\net.dir\SocketMultiplexer.cpp.obj
+[132/355] Building CXX object src\lib\net\CMakeFiles\net.dir\SecureSocket.cpp.obj
+[133/355] Building CXX object src\lib\net\CMakeFiles\net.dir\SslLogger.cpp.obj
+[134/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\AppUtil.cpp.obj
+[135/355] Building CXX object src\lib\net\CMakeFiles\net.dir\TCPListenSocket.cpp.obj
+[136/355] Building CXX object src\lib\net\CMakeFiles\net.dir\TCPSocket.cpp.obj
+[137/355] Linking CXX static library src\lib\net\net.lib
+[138/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\DisplayException.cpp.obj
+[139/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\DeskflowException.cpp.obj
+[140/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\IPrimaryComputer.cpp.obj
+[141/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\win32\AppUtilWindows.cpp.obj
+[142/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\KeyTypes.cpp.obj
+[143/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\Clipboard.cpp.obj
+[144/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\App.cpp.obj
+[145/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\IKeyState.cpp.obj
+[146/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\ClipboardChunk.cpp.obj
+[147/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\ProtocolTypes.cpp.obj
+[148/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\IClipboard.cpp.obj
+[149/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\PacketStreamFilter.cpp.obj
+[150/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\ClientApp.cpp.obj
+[151/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\Computer.cpp.obj
+[152/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\KeyState.cpp.obj
+[153/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\ProtocolUtil.cpp.obj
+[154/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\StreamChunker.cpp.obj
+[155/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\KeyMap.cpp.obj
+[156/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\KeyboardLayoutManager.cpp.obj
+[157/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\PlatformComputer.cpp.obj
+[158/355] Linking CXX static library src\lib\server\server.lib
+[159/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\ipc\DaemonIpcServer.cpp.obj
+[160/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\ipc\IpcServer.cpp.obj
+[161/355] Automatic MOC and UIC for target gui
+[162/355] Automatic MOC and UIC for target UnicodeTests
+[163/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\ServerApp.cpp.obj
+[164/355] Automatic MOC and UIC for target StringTests
+[165/355] Automatic MOC and UIC for target BaseExceptionTests
+[166/355] Automatic MOC and UIC for target EventQueueTests
+[167/355] Automatic MOC and UIC for target LogTests
+[168/355] Automatic MOC and UIC for target FileLogOutputterTests
+[169/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\ipc\CoreIpc.cpp.obj
+[170/355] Building CXX object src\lib\deskflow\CMakeFiles\app.dir\ipc\CoreIpcServer.cpp.obj
+[171/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\FileTail.cpp.obj
+[172/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\ComputerSetupModel.cpp.obj
+[173/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\Diagnostic.cpp.obj
+[174/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\Messages.cpp.obj
+[175/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\TlsUtility.cpp.obj
+[176/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\Logger.cpp.obj
+[177/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\VersionChecker.cpp.obj
+[178/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\gui_autogen\mocs_compilation.cpp.obj
+[179/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\config\Computer.cpp.obj
+[180/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\MainWindow.cpp.obj
+[181/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\config\ComputerList.cpp.obj
+[182/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\core\NetworkMonitor.cpp.obj
+[183/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\config\ServerConfig.cpp.obj
+[184/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\core\CoreProcess.cpp.obj
+[185/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\dialogs\ActionDialog.cpp.obj
+[186/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\dialogs\AboutDialog.cpp.obj
+[187/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\dialogs\FingerprintDialog.cpp.obj
+[188/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\dialogs\ClientConfigDialog.cpp.obj
+[189/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\dialogs\HelpDialog.cpp.obj
+[190/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\dialogs\HotkeyDialog.cpp.obj
+[191/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\dialogs\ComputerSettingsDialog.cpp.obj
+[192/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\ipc\CoreIpcClient.cpp.obj
+[193/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\ipc\IpcClient.cpp.obj
+[194/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\ipc\DaemonIpcClient.cpp.obj
+[195/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\validators\EmptyStringValidator.cpp.obj
+[196/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\validators\ComputerDuplicationsValidator.cpp.obj
+[197/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\validators\AliasValidator.cpp.obj
+[198/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\validators\IStringValidator.cpp.obj
+[199/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\dialogs\ServerConfigDialog.cpp.obj
+[200/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\dialogs\SettingsDialog.cpp.obj
+[201/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\validators\SpacesValidator.cpp.obj
+[202/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\validators\ComputerLineNameValidator.cpp.obj
+[203/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\validators\ComputerNameValidator.cpp.obj
+[204/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\validators\LineEditValidator.cpp.obj
+[205/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\validators\IpAddressValidator.cpp.obj
+[206/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\validators\ValidationError.cpp.obj
+[207/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\widgets\KeySequenceWidget.cpp.obj
+[208/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\widgets\ComputerSetupView.cpp.obj
+[209/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\widgets\LogDock.cpp.obj
+[210/355] Building C object src\lib\gui\CMakeFiles\gui.dir\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[211/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\widgets\FingerprintPreview.cpp.obj
+[212/355] Linking CXX static library src\lib\deskflow\app.lib
+[213/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\widgets\NewComputerWidget.cpp.obj
+[214/355] Automatic MOC and UIC for target FingerprintDatabaseTests
+[215/355] Automatic MOC and UIC for target FingerprintTests
+[216/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\widgets\RemoveComputerWidget.cpp.obj
+[217/355] Automatic MOC and UIC for target SecureUtilsTests
+[218/355] Automatic MOC and UIC for target ServerProxyTests
+[219/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\widgets\LogWidget.cpp.obj
+[220/355] Automatic MOC and UIC for target ClipboardTests
+[221/355] Automatic MOC and UIC for target IKeyStateTests
+[222/355] Automatic MOC and UIC for target KeyMapTests
+[223/355] Automatic MOC and UIC for target ClipboardChunksTests
+[224/355] Automatic MOC and UIC for target KeyStateTests
+[225/355] Automatic MOC and UIC for target KeyboardLayoutManagerTests
+[226/355] Automatic MOC and UIC for target MSWindowsClipboardTests
+[227/355] Building CXX object src\unittests\arch\CMakeFiles\ArchTests.dir\ArchTests_autogen\mocs_compilation.cpp.obj
+[228/355] Automatic MOC and UIC for target deskflow-core
+[229/355] Automatic MOC and UIC for target ClientProxyTests
+[230/355] Automatic MOC and UIC for target ServerConfigTests
+[231/355] Automatic MOC and UIC for target deskflow-daemon
+[232/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\widgets\SearchWidget.cpp.obj
+[233/355] Automatic MOC and UIC for target ServerTests
+[234/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\widgets\StatusBar.cpp.obj
+[235/355] Building CXX object src\lib\gui\CMakeFiles\gui.dir\widgets\SettingsDialogButtonBox.cpp.obj
+[236/355] Linking CXX static library src\lib\gui\gui.lib
+[237/355] Building CXX object src\unittests\base\CMakeFiles\FileLogOutputterTests.dir\FileLogOutputterTests_autogen\mocs_compilation.cpp.obj
+[238/355] Building CXX object src\unittests\arch\CMakeFiles\ArchTests.dir\ArchTests.cpp.obj
+[239/355] Building CXX object src\unittests\base\CMakeFiles\StringTests.dir\StringTests_autogen\mocs_compilation.cpp.obj
+[240/355] Building CXX object src\unittests\base\CMakeFiles\UnicodeTests.dir\UnicodeTests.cpp.obj
+[241/355] Automatic MOC and UIC for target deskflow
+[242/355] Building CXX object src\unittests\base\CMakeFiles\StringTests.dir\StringTests.cpp.obj
+[243/355] Building CXX object src\unittests\base\CMakeFiles\LogTests.dir\LogTests_autogen\mocs_compilation.cpp.obj
+[244/355] Building CXX object src\unittests\base\CMakeFiles\UnicodeTests.dir\UnicodeTests_autogen\mocs_compilation.cpp.obj
+[245/355] Building CXX object src\unittests\base\CMakeFiles\LogTests.dir\LogTests.cpp.obj
+[246/355] Automatic MOC and UIC for target ComputerTests
+[247/355] Automatic MOC and UIC for target LoggerTests
+[248/355] Automatic MOC and UIC for target NetworkMonitorTests
+[249/355] Building C object src\unittests\client\CMakeFiles\ServerProxyTests.dir\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[250/355] Building CXX object src\unittests\base\CMakeFiles\FileLogOutputterTests.dir\FileLogOutputterTests.cpp.obj
+[251/355] Building CXX object src\unittests\base\CMakeFiles\EventQueueTests.dir\EventQueueTests_autogen\mocs_compilation.cpp.obj
+[252/355] Building CXX object src\unittests\client\CMakeFiles\ServerProxyTests.dir\ServerProxyTests_autogen\mocs_compilation.cpp.obj
+[253/355] Building CXX object src\unittests\base\CMakeFiles\BaseExceptionTests.dir\BaseExceptionTests_autogen\mocs_compilation.cpp.obj
+[254/355] Automatic RCC for ../res/deskflow.qrc
+[255/355] Building CXX object src\unittests\base\CMakeFiles\BaseExceptionTests.dir\BaseExceptionTests.cpp.obj
+[256/355] Building CXX object src\apps\deskflow-gui\CMakeFiles\deskflow.dir\deskflow_autogen\mocs_compilation.cpp.obj
+[257/355] Building CXX object src\unittests\base\CMakeFiles\EventQueueTests.dir\EventQueueTests.cpp.obj
+[258/355] Building CXX object src\apps\deskflow-gui\CMakeFiles\deskflow.dir\deskflow_autogen\WG5ICXO7IL\qrc_deskflow.cpp.obj
+[259/355] Building RC object src\apps\deskflow-gui\CMakeFiles\deskflow.dir\deskflow.rc.res
+[260/355] Building C object src\apps\deskflow-gui\CMakeFiles\deskflow.dir\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[261/355] Building CXX object src\unittests\client\CMakeFiles\ServerProxyTests.dir\ServerProxyTests.cpp.obj
+[262/355] Building CXX object src\unittests\common\CMakeFiles\SettingsTests.dir\SettingsTests_autogen\mocs_compilation.cpp.obj
+[263/355] Building CXX object src\unittests\common\CMakeFiles\LogLevelTests.dir\LogLevelTests_autogen\mocs_compilation.cpp.obj
+[264/355] Building CXX object src\unittests\common\CMakeFiles\SettingsTests.dir\SettingsTests.cpp.obj
+[265/355] Building CXX object src\unittests\common\CMakeFiles\LogLevelTests.dir\LogLevelTests.cpp.obj
+[266/355] Building CXX object src\unittests\common\CMakeFiles\I18NTests.dir\I18NTests_autogen\mocs_compilation.cpp.obj
+[267/355] Building CXX object src\unittests\common\CMakeFiles\I18NTests.dir\I18NTests.cpp.obj
+[268/355] Building CXX object src\apps\deskflow-gui\CMakeFiles\deskflow.dir\deskflow-gui.cpp.obj
+[269/355] Building CXX object src\unittests\common\CMakeFiles\KeySequenceTests.dir\KeySequenceTests_autogen\mocs_compilation.cpp.obj
+[270/355] Building CXX object src\unittests\deskflow\CMakeFiles\ClipboardTests.dir\ClipboardTests_autogen\mocs_compilation.cpp.obj
+[271/355] Building CXX object src\unittests\common\CMakeFiles\KeySequenceTests.dir\KeySequenceTests.cpp.obj
+[272/355] Building CXX object src\unittests\deskflow\CMakeFiles\ClipboardTests.dir\ClipboardTests.cpp.obj
+[273/355] Building CXX object src\unittests\deskflow\CMakeFiles\ClipboardChunksTests.dir\ClipboardChunksTests_autogen\mocs_compilation.cpp.obj
+[274/355] Building CXX object src\unittests\deskflow\CMakeFiles\ClipboardChunksTests.dir\ClipboardChunksTests.cpp.obj
+[275/355] Building CXX object src\unittests\deskflow\CMakeFiles\IKeyStateTests.dir\IKeyStateTests_autogen\mocs_compilation.cpp.obj
+[276/355] Building C object src\unittests\gui\CMakeFiles\LoggerTests.dir\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[277/355] Building CXX object src\unittests\deskflow\CMakeFiles\IKeyStateTests.dir\IKeyStateTests.cpp.obj
+[278/355] Building CXX object src\unittests\deskflow\CMakeFiles\KeyMapTests.dir\KeyMapTests_autogen\mocs_compilation.cpp.obj
+[279/355] Building CXX object src\unittests\deskflow\CMakeFiles\KeyMapTests.dir\KeyMapTests.cpp.obj
+[280/355] Building C object src\unittests\gui\config\CMakeFiles\ComputerTests.dir\__\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[281/355] Building CXX object src\unittests\deskflow\CMakeFiles\KeyboardLayoutManagerTests.dir\KeyboardLayoutManagerTests_autogen\mocs_compilation.cpp.obj
+[282/355] Building CXX object src\unittests\deskflow\CMakeFiles\KeyStateTests.dir\KeyStateTests_autogen\mocs_compilation.cpp.obj
+[283/355] Building C object src\unittests\gui\core\CMakeFiles\NetworkMonitorTests.dir\__\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[284/355] Building CXX object src\unittests\deskflow\CMakeFiles\KeyStateTests.dir\KeyStateTests.cpp.obj
+[285/355] Building C object src\unittests\net\CMakeFiles\SecureUtilsTests.dir\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[286/355] Building CXX object src\unittests\deskflow\CMakeFiles\KeyboardLayoutManagerTests.dir\KeyboardLayoutManagerTests.cpp.obj
+[287/355] Building CXX object src\unittests\gui\CMakeFiles\LoggerTests.dir\LoggerTests_autogen\mocs_compilation.cpp.obj
+[288/355] Building C object src\unittests\net\CMakeFiles\FingerprintTests.dir\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[289/355] Building CXX object src\unittests\gui\config\CMakeFiles\ComputerTests.dir\ComputerTests_autogen\mocs_compilation.cpp.obj
+[290/355] Building CXX object src\unittests\gui\CMakeFiles\LoggerTests.dir\LoggerTests.cpp.obj
+[291/355] Building C object src\unittests\net\CMakeFiles\FingerprintDatabaseTests.dir\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[292/355] Building CXX object src\unittests\gui\core\CMakeFiles\NetworkMonitorTests.dir\NetworkMonitorTests_autogen\mocs_compilation.cpp.obj
+[293/355] Building CXX object src\unittests\gui\config\CMakeFiles\ComputerTests.dir\ComputerTests.cpp.obj
+[294/355] Building CXX object src\unittests\net\CMakeFiles\SecureUtilsTests.dir\SecureUtilsTests_autogen\mocs_compilation.cpp.obj
+[295/355] Building CXX object src\unittests\gui\core\CMakeFiles\NetworkMonitorTests.dir\NetworkMonitorTests.cpp.obj
+[296/355] Building C object src\unittests\server\CMakeFiles\ServerConfigTests.dir\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[297/355] Building CXX object src\unittests\net\CMakeFiles\SecureUtilsTests.dir\SecureUtilsTests.cpp.obj
+[298/355] Building CXX object src\unittests\net\CMakeFiles\FingerprintTests.dir\FingerprintTests_autogen\mocs_compilation.cpp.obj
+[299/355] Building C object src\unittests\server\CMakeFiles\ServerTests.dir\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[300/355] Building CXX object src\unittests\net\CMakeFiles\FingerprintTests.dir\FingerprintTests.cpp.obj
+[301/355] Building CXX object src\unittests\net\CMakeFiles\FingerprintDatabaseTests.dir\FingerprintDatabaseTests_autogen\mocs_compilation.cpp.obj
+[302/355] Building C object src\unittests\server\CMakeFiles\ClientProxyTests.dir\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[303/355] Building CXX object src\apps\deskflow-core\CMakeFiles\deskflow-core.dir\deskflow-core_autogen\mocs_compilation.cpp.obj
+[304/355] Building CXX object src\unittests\net\CMakeFiles\FingerprintDatabaseTests.dir\FingerprintDatabaseTests.cpp.obj
+[305/355] Building CXX object src\unittests\platform\CMakeFiles\MSWindowsClipboardTests.dir\MSWindowsClipboardTests_autogen\mocs_compilation.cpp.obj
+[306/355] Building CXX object src\unittests\server\CMakeFiles\ClientProxyTests.dir\ClientProxyTests_autogen\mocs_compilation.cpp.obj
+[307/355] Building CXX object src\unittests\server\CMakeFiles\ServerConfigTests.dir\ServerConfigTests_autogen\mocs_compilation.cpp.obj
+[308/355] Building C object src\apps\deskflow-core\CMakeFiles\deskflow-core.dir\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[309/355] Building CXX object src\unittests\platform\CMakeFiles\MSWindowsClipboardTests.dir\MSWindowsClipboardTests.cpp.obj
+[310/355] Building RC object src\apps\deskflow-core\CMakeFiles\deskflow-core.dir\deskflow-core.rc.res
+[311/355] Building CXX object src\unittests\server\CMakeFiles\ServerTests.dir\ServerTests_autogen\mocs_compilation.cpp.obj
+[312/355] Building RC object src\apps\deskflow-daemon\CMakeFiles\deskflow-daemon.dir\deskflow-daemon.rc.res
+[313/355] Building CXX object src\unittests\server\CMakeFiles\ServerConfigTests.dir\ServerConfigTests.cpp.obj
+[314/355] Building CXX object src\unittests\server\CMakeFiles\ServerTests.dir\ServerTests.cpp.obj
+[315/355] Building C object src\apps\deskflow-daemon\CMakeFiles\deskflow-daemon.dir\__\__\__\vcpkg_installed\x64-windows-release\include\openssl\applink.c.obj
+[316/355] Building CXX object src\unittests\server\CMakeFiles\ClientProxyTests.dir\ClientProxyTests.cpp.obj
+[317/355] Linking CXX executable src\unittests\base\StringTests.exe
+[318/355] Linking CXX executable src\unittests\arch\ArchTests.exe
+[319/355] Linking CXX executable src\unittests\base\UnicodeTests.exe
+[320/355] Linking CXX executable src\unittests\base\LogTests.exe
+[321/355] Building CXX object src\apps\deskflow-core\CMakeFiles\deskflow-core.dir\Ku0108HidSwitch.cpp.obj
+[322/355] Linking CXX executable src\unittests\base\FileLogOutputterTests.exe
+[323/355] Building CXX object src\apps\deskflow-core\CMakeFiles\deskflow-core.dir\CoreArgParser.cpp.obj
+[324/355] Building CXX object src\apps\deskflow-daemon\CMakeFiles\deskflow-daemon.dir\deskflow-daemon_autogen\mocs_compilation.cpp.obj
+[325/355] Linking CXX executable src\unittests\base\BaseExceptionTests.exe
+[326/355] Linking CXX executable src\unittests\base\EventQueueTests.exe
+[327/355] Linking CXX executable src\unittests\common\LogLevelTests.exe
+[328/355] Linking CXX executable src\unittests\common\SettingsTests.exe
+[329/355] Linking CXX executable src\unittests\common\I18NTests.exe
+[330/355] Linking CXX executable src\unittests\common\KeySequenceTests.exe
+[331/355] Linking CXX executable src\unittests\client\ServerProxyTests.exe
+[332/355] Building CXX object src\apps\deskflow-core\CMakeFiles\deskflow-core.dir\deskflow-core.cpp.obj
+[333/355] Linking CXX executable src\unittests\deskflow\IKeyStateTests.exe
+[334/355] Linking CXX executable src\unittests\deskflow\ClipboardTests.exe
+[335/355] Linking CXX executable src\unittests\deskflow\ClipboardChunksTests.exe
+[336/355] Linking CXX executable src\unittests\deskflow\KeyMapTests.exe
+[337/355] Linking CXX executable src\unittests\deskflow\KeyStateTests.exe
+[338/355] Linking CXX executable src\unittests\deskflow\KeyboardLayoutManagerTests.exe
+[339/355] Linking CXX executable src\unittests\platform\MSWindowsClipboardTests.exe
+[340/355] Linking CXX executable src\unittests\net\SecureUtilsTests.exe
+[341/355] Linking CXX executable src\unittests\gui\config\ComputerTests.exe
+[342/355] Linking CXX executable src\unittests\net\FingerprintDatabaseTests.exe
+[343/355] Linking CXX executable src\unittests\net\FingerprintTests.exe
+[344/355] Building CXX object src\apps\deskflow-daemon\CMakeFiles\deskflow-daemon.dir\deskflow-daemon.cpp.obj
+[345/355] Linking CXX executable src\unittests\gui\LoggerTests.exe
+E:\deskflow-altgr\build-vcpkg\vcpkg_installed\x64-windows-release\bin\libcrypto-3-x64.dll -> E:\deskflow-altgr\build-vcpkg\src\unittests\gui\libcrypto-3-x64.dll done
+[346/355] Linking CXX executable src\unittests\gui\core\NetworkMonitorTests.exe
+E:\deskflow-altgr\build-vcpkg\vcpkg_installed\x64-windows-release\bin\libcrypto-3-x64.dll -> E:\deskflow-altgr\build-vcpkg\src\unittests\gui\core\libcrypto-3-x64.dll done
+[347/355] Building CXX object src\apps\deskflow-daemon\CMakeFiles\deskflow-daemon.dir\DaemonApp.cpp.obj
+[348/355] Linking CXX executable src\unittests\server\ServerConfigTests.exe
+[349/355] Linking CXX executable src\unittests\server\ServerTests.exe
+[350/355] Linking CXX executable src\unittests\server\ClientProxyTests.exe
+[351/355] Linking CXX executable bin\deskflow-daemon.exe
+[352/355] Linking CXX executable bin\deskflow-core.exe
+E:\deskflow-altgr\build-vcpkg\vcpkg_installed\x64-windows-release\bin\libssl-3-x64.dll -> E:\deskflow-altgr\build-vcpkg\bin\libssl-3-x64.dll done
+[353/355] Linking CXX executable bin\deskflow.exe
+E:\deskflow-altgr\build-vcpkg\vcpkg_installed\x64-windows-release\bin\libcrypto-3-x64.dll -> E:\deskflow-altgr\build-vcpkg\bin\libcrypto-3-x64.dll done
+Creating E:\deskflow-altgr\build-vcpkg\qt-depends...
+Adding local dependencyE:/deskflow-altgr/build-vcpkg/bin/libcrypto-3-x64.dll
+E:\deskflow-altgr\build-vcpkg\bin\deskflow.exe 64 bit, release executable
+Adding in plugin type generic for module: Qt6Gui
+Adding in plugin type iconengines for module: Qt6Gui
+Adding Qt6Svg for qsvgicon.dll from plugin type: iconengines
+Adding in plugin type imageformats for module: Qt6Gui
+Adding in plugin type networkinformation for module: Qt6Network
+Adding in plugin type platforms for module: Qt6Gui
+Adding in plugin type styles for module: Qt6Widgets
+Adding in plugin type tls for module: Qt6Network
+Skipping plugin qopensslbackend.dll. Use -force-openssl or specify -openssl-root if you want to use it.
+Performing additional pass of finding Qt plugins due to updated Qt module list: Qt6Core Qt6Gui Qt6Network Qt6Svg Qt6Widgets
+Adding in plugin type generic for module: Qt6Gui
+Adding in plugin type iconengines for module: Qt6Gui
+Adding in plugin type imageformats for module: Qt6Gui
+Adding in plugin type networkinformation for module: Qt6Network
+Adding in plugin type platforms for module: Qt6Gui
+Adding in plugin type styles for module: Qt6Widgets
+Adding in plugin type tls for module: Qt6Network
+Skipping plugin qopensslbackend.dll. Use -force-openssl or specify -openssl-root if you want to use it.
+Direct dependencies: Qt6Core Qt6Gui Qt6Network Qt6Widgets
+All dependencies   : Qt6Core Qt6Gui Qt6Network Qt6Widgets
+To be deployed     : Qt6Core Qt6Gui Qt6Network Qt6Svg Qt6Widgets
+Skipping system library C:/Windows/system32/icuuc.dll
+Updating Qt6Core.dll.
+Updating Qt6Gui.dll.
+Updating Qt6Network.dll.
+Updating Qt6Svg.dll.
+Updating Qt6Widgets.dll.
+Updating dxcompiler.dll.
+Updating dxil.dll.
+Creating directory E:/deskflow-altgr/build-vcpkg/qt-depends/plugins/generic.
+Updating qtuiotouchplugin.dll.
+Creating directory E:/deskflow-altgr/build-vcpkg/qt-depends/plugins/iconengines.
+Updating qsvgicon.dll.
+Creating directory E:/deskflow-altgr/build-vcpkg/qt-depends/plugins/imageformats.
+Updating qgif.dll.
+Updating qico.dll.
+Updating qjpeg.dll.
+Updating qsvg.dll.
+Creating directory E:/deskflow-altgr/build-vcpkg/qt-depends/plugins/networkinformation.
+Updating qnetworklistmanager.dll.
+Creating directory E:/deskflow-altgr/build-vcpkg/qt-depends/plugins/platforms.
+Updating qwindows.dll.
+Creating directory E:/deskflow-altgr/build-vcpkg/qt-depends/plugins/styles.
+Updating qmodernwindowsstyle.dll.
+Creating directory E:/deskflow-altgr/build-vcpkg/qt-depends/plugins/tls.
+Updating qcertonlybackend.dll.
+Updating qschannelbackend.dll.
+Creating E:\deskflow-altgr\build-vcpkg\qt-depends\translations...
+Creating qt_ar.qm...
+Creating qt_bg.qm...
+Creating qt_ca.qm...
+Creating qt_cs.qm...
+Creating qt_da.qm...
+Creating qt_de.qm...
+Creating qt_en.qm...
+Creating qt_es.qm...
+Creating qt_fa.qm...
+Creating qt_fi.qm...
+Creating qt_fr.qm...
+Creating qt_gd.qm...
+Creating qt_he.qm...
+Creating qt_hr.qm...
+Creating qt_hu.qm...
+Creating qt_it.qm...
+Creating qt_ja.qm...
+Creating qt_ka.qm...
+Creating qt_kk.qm...
+Creating qt_ko.qm...
+Creating qt_lg.qm...
+Creating qt_lv.qm...
+Creating qt_nl.qm...
+Creating qt_nn.qm...
+Creating qt_pl.qm...
+Creating qt_pt_BR.qm...
+Creating qt_ru.qm...
+Creating qt_sk.qm...
+Creating qt_sv.qm...
+Creating qt_tr.qm...
+Creating qt_uk.qm...
+Creating qt_zh_CN.qm...
+Creating qt_zh_TW.qm...
+[354/355] Running utility command for run_tests
+Test project E:/deskflow-altgr/build-vcpkg/src/unittests
+      Start  1: ArchTests
+ 1/28 Test  #1: ArchTests ........................   Passed    0.09 sec
+      Start  2: StringTests
+ 2/28 Test  #2: StringTests ......................   Passed    0.07 sec
+      Start  3: UnicodeTests
+ 3/28 Test  #3: UnicodeTests .....................   Passed    0.05 sec
+      Start  4: LogTests
+ 4/28 Test  #4: LogTests .........................   Passed    0.06 sec
+      Start  5: FileLogOutputterTests
+ 5/28 Test  #5: FileLogOutputterTests ............   Passed    0.15 sec
+      Start  6: BaseExceptionTests
+ 6/28 Test  #6: BaseExceptionTests ...............   Passed    0.05 sec
+      Start  7: EventQueueTests
+ 7/28 Test  #7: EventQueueTests ..................   Passed    0.06 sec
+      Start  8: ServerProxyTests
+ 8/28 Test  #8: ServerProxyTests .................   Passed    0.07 sec
+      Start  9: SettingsTests
+ 9/28 Test  #9: SettingsTests ....................   Passed   26.09 sec
+      Start 10: LogLevelTests
+10/28 Test #10: LogLevelTests ....................   Passed    0.11 sec
+      Start 11: I18NTests
+11/28 Test #11: I18NTests ........................   Passed    1.68 sec
+      Start 12: KeySequenceTests
+12/28 Test #12: KeySequenceTests .................   Passed    0.06 sec
+      Start 13: ClipboardTests
+13/28 Test #13: ClipboardTests ...................   Passed    0.07 sec
+      Start 14: ClipboardChunksTests
+14/28 Test #14: ClipboardChunksTests .............   Passed    0.07 sec
+      Start 15: IKeyStateTests
+15/28 Test #15: IKeyStateTests ...................   Passed    0.05 sec
+      Start 16: KeyMapTests
+16/28 Test #16: KeyMapTests ......................   Passed    0.06 sec
+      Start 17: KeyStateTests
+17/28 Test #17: KeyStateTests ....................   Passed    0.06 sec
+      Start 18: KeyboardLayoutManagerTests
+18/28 Test #18: KeyboardLayoutManagerTests .......   Passed    0.06 sec
+      Start 19: LoggerTests
+19/28 Test #19: LoggerTests ......................   Passed    0.53 sec
+      Start 20: ComputerTests
+20/28 Test #20: ComputerTests ....................   Passed    3.74 sec
+      Start 21: NetworkMonitorTests
+21/28 Test #21: NetworkMonitorTests ..............   Passed    0.12 sec
+      Start 22: SecureUtilsTests
+22/28 Test #22: SecureUtilsTests .................   Passed    0.06 sec
+      Start 23: FingerprintTests
+23/28 Test #23: FingerprintTests .................   Passed    0.06 sec
+      Start 24: FingerprintDatabaseTests
+24/28 Test #24: FingerprintDatabaseTests .........   Passed    0.07 sec
+      Start 25: MSWindowsClipboardTests
+25/28 Test #25: MSWindowsClipboardTests ..........   Passed    0.09 sec
+      Start 26: ServerConfigTests
+26/28 Test #26: ServerConfigTests ................   Passed    0.08 sec
+      Start 27: ServerTests
+27/28 Test #27: ServerTests ......................   Passed    0.06 sec
+      Start 28: ClientProxyTests
+28/28 Test #28: ClientProxyTests .................   Passed    0.07 sec
+
+100% tests passed, 0 tests failed out of 28
+
+Total Test time (real) =  33.94 sec
+
+
+Codice uscita compilazione: 0
