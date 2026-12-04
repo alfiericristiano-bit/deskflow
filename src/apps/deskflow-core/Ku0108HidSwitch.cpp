@@ -109,9 +109,9 @@ void Ku0108HidSwitch::processRawInput(void *rawInputHandle)
           QStringLiteral("MLTD26090024"));
     } else if (report[1] == 0x02 && !m_pasteDown) {
       m_pasteDown = true;
-      LOG_INFO("KU-0108 INCOLLA: requesting Deskflow switch to PC-16");
+      LOG_INFO("KU-0108 INCOLLA: requesting Deskflow switch to pc-16");
       Q_EMIT deskflow::core::ipc::CoreIpcServer::instance().switchToComputerRequested(
-          QStringLiteral("PC-16"));
+          QStringLiteral("pc-16"));
     }
   }
 }
