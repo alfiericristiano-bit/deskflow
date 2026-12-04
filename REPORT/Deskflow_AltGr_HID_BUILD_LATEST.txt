@@ -1,6 +1,6 @@
 ﻿**********************
 Inizio trascrizione Windows PowerShell
-Ora di inizio: 20261204092152
+Ora di inizio: 20261204092242
 Nome utente: SALICO_IT\cristianoalfieri
 Esegui come utente: SALICO_IT\cristianoalfieri
 Nome configurazione: 
@@ -19,23 +19,38 @@ SerializationVersion: 1.1.0.1
 Trascrizione avviata. File di output: C:\Users\cristianoalfieri\Documents\Deskflow_AltGr_HID_BUILD.txt
 
 === AGGIORNAMENTO SORGENTI ===
-remote: Enumerating objects: 11, done.
-remote: Counting objects: 100% (11/11), done.
-remote: Compressing objects: 100% (6/6), done.
-remote: Total 6 (delta 4), reused 0 (delta 0), pack-reused 0 (from 0)
-Unpacking objects: 100% (6/6), 594 bytes | 0 bytes/s, done.
 From https://github.com/alfiericristiano-bit/deskflow
  * branch                fix/windows-altgr-right-menu -> FETCH_HEAD
-   feb2845d7..946536311  fix/windows-altgr-right-menu -> origin/fix/windows-altgr-right-menu
-Updating feb2845d7..946536311
-Fast-forward
- src/apps/deskflow-core/Ku0108HidSwitch.cpp | 4 ++--
- 1 file changed, 2 insertions(+), 2 deletions(-)
+Already up to date.
+
+=== RICERCA CMAKE ===
+CMake trovato: C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+cmake version 4.3.1-msvc1
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
 
 === COMPILAZIONE ===
+[0/2] Re-checking globbed directories...
+[9/20] Building CXX object src\apps\deskflow-core\CMakeFiles\deskflow-core.dir\Ku0108HidSwitch.cpp.obj
+FAILED: [code=2] src/apps/deskflow-core/CMakeFiles/deskflow-core.dir/Ku0108HidSwitch.cpp.obj
+C:\PROGRA~1\MIB055~1\18\COMMUN~1\VC\Tools\MSVC\1451~1.362\bin\Hostx64\x64\cl.exe  /nologo /TP -DHAVE_FORMAT -DNDEBUG -DQ
+T_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_CR
+T_SECURE_NO_WARNINGS -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -D_WINDOWS -D_XKEYCHECK_H -IE:\deskflow-altg
+r\build-vcpkg\src\apps\deskflow-core\deskflow-core_autogen\include -IE:\deskflow-altgr\src\lib -IE:\deskflow-altgr\build
+-vcpkg\src\lib -external:IC:\Qt\6.11.3\msvc2022_64\include\QtCore -external:IC:\Qt\6.11.3\msvc2022_64\include -external:
+IC:\Qt\6.11.3\msvc2022_64\mkspecs\win32-msvc -external:IE:\deskflow-altgr\build-vcpkg\vcpkg_installed\x64-windows-releas
+e\include -external:IC:\Qt\6.11.3\msvc2022_64\include\QtNetwork -external:IC:\Qt\6.11.3\msvc2022_64\include\QtWidgets -e
+xternal:IC:\Qt\6.11.3\msvc2022_64\include\QtGui -external:W0 /DWIN32 /D_WINDOWS /EHsc /MP /O2 /Ob2 /DNDEBUG /MD /O2 /Ob2
+ -std:c++20 -MD -Zc:__cplusplus -permissive- -utf-8 /showIncludes /Fosrc\apps\deskflow-core\CMakeFiles\deskflow-core.dir
+\Ku0108HidSwitch.cpp.obj /Fdsrc\apps\deskflow-core\CMakeFiles\deskflow-core.dir\ /FS -c E:\deskflow-altgr\src\apps\deskf
+low-core\Ku0108HidSwitch.cpp
+C:\Qt\6.11.3\msvc2022_64\include\QtCore/qglobal.h(14): fatal error C1083: Non è possibile aprire il file inclusione: 'ty
+pe_traits': No such file or directory
+[10/20] Running utility command for docs
+ninja: build stopped: subcommand failed.
 
-ERRORE: Termine 'cmake' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+ERRORE: Compilazione fallita
 **********************
 Fine trascrizione Windows PowerShell
-Ora di fine: 20261204092154
+Ora di fine: 20261204092245
 **********************
