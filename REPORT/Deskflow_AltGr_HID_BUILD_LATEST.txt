@@ -1,0 +1,41 @@
+﻿**********************
+Inizio trascrizione Windows PowerShell
+Ora di inizio: 20261204092152
+Nome utente: SALICO_IT\cristianoalfieri
+Esegui come utente: SALICO_IT\cristianoalfieri
+Nome configurazione: 
+Computer PC-16 (Microsoft Windows NT 10.0.19045.0)
+Applicazione host: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ID processo: 14516
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Trascrizione avviata. File di output: C:\Users\cristianoalfieri\Documents\Deskflow_AltGr_HID_BUILD.txt
+
+=== AGGIORNAMENTO SORGENTI ===
+remote: Enumerating objects: 11, done.
+remote: Counting objects: 100% (11/11), done.
+remote: Compressing objects: 100% (6/6), done.
+remote: Total 6 (delta 4), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (6/6), 594 bytes | 0 bytes/s, done.
+From https://github.com/alfiericristiano-bit/deskflow
+ * branch                fix/windows-altgr-right-menu -> FETCH_HEAD
+   feb2845d7..946536311  fix/windows-altgr-right-menu -> origin/fix/windows-altgr-right-menu
+Updating feb2845d7..946536311
+Fast-forward
+ src/apps/deskflow-core/Ku0108HidSwitch.cpp | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+=== COMPILAZIONE ===
+
+ERRORE: Termine 'cmake' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+**********************
+Fine trascrizione Windows PowerShell
+Ora di fine: 20261204092154
+**********************
